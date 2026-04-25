@@ -31,14 +31,14 @@ const Tile = ({ work, onClick }: { work: Work; onClick: () => void }) => (
           </span>
           <span className="h-1.5 w-1.5 rounded-full" style={{ background: work.accent }} />
         </div>
-        <div>
+        {/* <div>
           <p
             className="font-serif text-2xl md:text-3xl leading-tight"
             style={{ color: "#fffaf0" }}
           >
             {work.title}
           </p>
-        </div>
+        </div> */}
       </div>
     </div>
     <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
